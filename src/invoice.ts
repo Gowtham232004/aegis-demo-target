@@ -4,6 +4,6 @@ export interface InvoiceItem {
   unitPrice: number;
 }
 
-export function totalCents(items: Array<{ sku: string; qty: number }>): number {
+export function totalCents(items: InvoiceItem[]): number {
   return items.reduce((sum, item) => sum + item.qty * item.unitPrice, 0);
 }
