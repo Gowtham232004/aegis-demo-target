@@ -1,2 +1,2 @@
-requets==2.32.0
+requests==2.32.0
 pytest==8.3.0
